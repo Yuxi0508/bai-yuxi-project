@@ -1,0 +1,40 @@
+{
+  "cssvalidation" : {
+     "uri"       : "styles.css",
+     "checkedby" : "http://www.w3.org/2005/07/css-validator",
+     "csslevel"  : "css3",
+     "date"      : "2026-12-13T08:33:41Z",
+     "timestamp" : "1797194021007",
+     "validity"  : true,
+     "result"    : {
+		"errorcount"   : 0,
+		"warningcount" : 3
+                   }
+       ,
+     "warnings"   : [
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 121,
+         "message" :  "\u201C::-webkit-inner-spin-button\u201D is a vendor extended pseudo-element",
+         "type"    :  "vendor-ext-pseudo-element",
+         "level"   : 0
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 122,
+         "message" :  "\u201C::-webkit-outer-spin-button\u201D is a vendor extended pseudo-element",
+         "type"    :  "vendor-ext-pseudo-element",
+         "level"   : 0
+      }
+     ,
+      {
+         "source"  : "file://localhost/styles.css",
+         "line"    : 123,
+         "message" :  "\u201C-webkit-appearance\u201D is a vendor extension",
+         "type"    :  "vendor-extension",
+         "level"   : 0
+      }
+                     ]
+    }
+}
