@@ -41,7 +41,6 @@ To use the Bill Splitter, enter the bill including tax and the number of people,
 - images/pizza.jpg: Giona Mason, [Pexels photo](https://www.pexels.com/photo/plates-of-pizza-19260948/), [Pexels License](https://www.pexels.com/license/). Reduced resolution.
 - media/restaurant-ambience.ogg: stephan, [Restaurant Ambience on Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Restaurant_ambience.ogg). Public domain; unchanged.
 - Dining information: [UWGB directory](https://www.uwgb.edu/union/about/maps-building-directory/), [meal options](https://www.uwgb.edu/dining/green-bay/meal-plans/), [dining hours](https://www.uwgb.edu/union/about/hours/) and [merchant directory](https://www.uwgb.edu/union/id-services/).
-- No external code, libraries or templates were copied or adapted.
 
 ## Reflection
 
