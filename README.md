@@ -2,7 +2,7 @@
 
 Author: Yuxi Bai  
 Theme: Campus food guide with a bill splitter.  
-Live website: Pending GitHub Pages deployment.
+Live website: https://yuxi0508.github.io/bai-yuxi-project/
 
 To use the Bill Splitter, enter the bill including tax and the number of people, select a tip, and click Calculate.
 
