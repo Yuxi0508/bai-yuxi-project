@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bill Splitter | UW–Green Bay Food Guide</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Bill Splitter</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html"><q>Food Guide</q></a>
+      <a href="tool.html" aria-current="page">Bill Splitter</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Split a Meal with Friends</h2>
+      <p>Use this tool for a meal at <abbr title="University of Wisconsin–Green Bay">UWGB</abbr> or around town. Enter the bill <strong>including tax, before adding a tip</strong>. All amounts are in US dollars.</p>
+      <ul>
+        <li>Enter a bill from $0.01 to $10,000, with up to two decimal places.</li>
+        <li>Enter a whole number of people from 1 to 100.</li>
+        <li>Choose a tip. Do not add it again if the restaurant already included it.</li>
+      </ul>
+      <p><label for="bill">Bill total ($):</label>
+        <input id="bill" type="number" min="0.01" max="10000" step="0.01"></p>
+      <p><label for="people">Number of people:</label>
+        <input id="people" type="number" min="1" max="100" step="1"></p>
+      <p><label for="tip">Tip percentage:</label>
+        <select id="tip">
+          <option value="15">15%</option>
+          <option value="18" selected>18%</option>
+          <option value="20">20%</option>
+        </select></p>
+      <button id="calculate" type="button">Calculate</button>
+      <p id="error-message" role="alert"></p>
+      <noscript><p>Enable JavaScript to use this tool.</p></noscript>
+    </section>
+
+    <section aria-live="polite" aria-atomic="true">
+      <h2>Results</h2>
+      <div id="results"><p>Enter your values and click Calculate.</p></div>
+    </section>
+
+    <section>
+      <h2>Example</h2>
+      <p>A $50 bill with an 18% tip is $59. For three people, the shares are $19.67, $19.67 and $19.66.</p>
+      <p><a href="https://www.uwgb.edu/dining/green-bay/">Visit the official UWGB dining website</a>.</p>
+    </section>
+
+    <section>
+      <h2>Meal Ideas</h2>
+      <p>Illustrative food photos, not photographs of campus meals.</p>
+      <figure>
+        <img src="images/bagel-coffee.jpg" alt="Bagels served with a cup of coffee" width="933" height="1400" loading="lazy">
+        <figcaption>Photo by <a href="https://www.pexels.com/photo/bagels-and-a-cup-of-coffee-on-a-table-20031869/">hiven zhu on Pexels</a>.</figcaption>
+      </figure>
+      <figure>
+        <img src="images/pizza.jpg" alt="Different pizzas arranged on a table" width="857" height="1200" loading="lazy">
+        <figcaption>Photo by <a href="https://www.pexels.com/photo/plates-of-pizza-19260948/">Giona Mason on Pexels</a>.</figcaption>
+      </figure>
+      <p class="small-text">Photos used under the <a href="https://www.pexels.com/license/">Pexels License</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Campus Food Guide by Yuxi Bai | COMP SCI 120</p>
+  </footer>
+</body>
+</html>
